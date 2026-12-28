@@ -1,0 +1,1 @@
+window.CONFIG={version:"app-20261228",open:false,saveUrl:"https://script.google.com/macros/s/AKfycbyUQbjDdS_b4Jt29e_K92HxU33J5amCDSMGV28TjdY8xJr1xy16solI0TOYIVzVuJII1g/exec",reward:"",approvalDate:"",approvalNo:"ENG 2026-12b",contact:"kawasaki@hosei.ac.jp",place:"",consentVersion:"説明文書-20261228-下書き",plan:[4,4,4,4],mix:[.25,.25,.25,.25]};
